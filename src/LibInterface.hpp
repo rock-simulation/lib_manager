@@ -86,7 +86,7 @@ extern "C" lib_manager::LibInterface* create_c(lib_manager::LibManager *theManag
   }
 
 #define CREATE_MODULE_INFO()                    \
-  void createModuleInfo() {                     \
+  void createModuleInfo() override {            \
     moduleInfo.name = getLibName();             \
     moduleInfo.src = GIT_INFO_SRC_STR;          \
     moduleInfo.revision = GIT_INFO_REV_STR;     \
